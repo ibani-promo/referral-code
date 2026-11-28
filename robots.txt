@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ibani-promo.github.io/referral-code/sitemap.xml
