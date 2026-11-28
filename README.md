@@ -2,4 +2,4 @@
 
 https://ibani-promo.github.io/referral-code/
 
-Upload all files to the repository root. Enable GitHub Pages from main / root. Offer conditions and direct referral URL were not independently confirmed. The code is shown for manual use.
+Upload all files to the repository root. Seven pages, four languages, local PNG and SVG graphics. Official referral: https://www.ibani.com/referral?code=DPjQZpLi
